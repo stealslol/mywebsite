@@ -1,9 +1,13 @@
+// Обработка нажатия на кнопку "Accept"
 document.getElementById('accept').addEventListener('click', function() {
     // Показ гифки
-    document.getElementById('gif-container').style.display = 'block';
+    document.getElementById('gif-container').classList.remove('hidden');
+
+    // Получаем элемент аудио
+    const acceptSound = document.getElementById('accept-sound');
 
     // Воспроизведение звука
-    document.getElementById('sound').play();
+    acceptSound.play();
 
     // Полноэкранный режим
     if (document.documentElement.requestFullscreen) {
@@ -17,7 +21,14 @@ document.getElementById('accept').addEventListener('click', function() {
     }
 });
 
+// Обработка нажатия на кнопку "Decline"
 document.getElementById('decline').addEventListener('click', function() {
-    // Переход на сайт Google
-    window.location.href = 'https://www.google.com';
+    // Показ изображения
+    document.getElementById('image-container').classList.remove('hidden');
+
+    // Получаем элемент аудио
+    const declineSound = document.getElementById('decline-sound');
+
+    // Воспроизведение звука
+    declineSound.play();
 });
