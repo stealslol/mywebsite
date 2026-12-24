@@ -1,14 +1,14 @@
 body {
     font-family: Arial, sans-serif;
     text-align: center;
-    background-color: #f0f0f0;
+    background-color: black; /* Черный фон */
     margin: 0;
     padding: 20px;
 }
 
 .warning {
     font-size: 1.5em;
-    color: red;
+    color: purple; /* Фиолетовый текст */
     margin-bottom: 20px;
 }
 
@@ -21,6 +21,17 @@ button {
     font-size: 1.2em;
     margin: 0 10px;
     cursor: pointer;
+    border: 1px solid #ccc; /* Минимальная обводка */
+}
+
+#accept {
+    background-color: purple; /* Фиолетовая кнопка Accept */
+    color: white;
+}
+
+#decline {
+    background-color: white; /* Белая кнопка Decline */
+    color: black;
 }
 
 .hidden {
@@ -28,5 +39,17 @@ button {
 }
 
 #gif-container, #image-container {
-    margin-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#gif-container img, #image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Картинка и гифка на весь экран */
 }
